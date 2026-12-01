@@ -1,0 +1,5 @@
+case,filename,filepath,true,pred,p_pneumonia,outcome,subtype
+C1,IM-0103-0001.jpeg,/kaggle/input/chest-xray-pneumonia/chest_xray/test/NORMAL/IM-0103-0001.jpeg,NORMAL,NORMAL,5.7308275245304685e-06,TN,normal
+C2,person83_bacteria_410.jpeg,/kaggle/input/chest-xray-pneumonia/chest_xray/test/PNEUMONIA/person83_bacteria_410.jpeg,PNEUMONIA,PNEUMONIA,1.0,TP,bacteria
+C3,IM-0022-0001.jpeg,/kaggle/input/chest-xray-pneumonia/chest_xray/test/NORMAL/IM-0022-0001.jpeg,NORMAL,PNEUMONIA,1.0,FP,normal
+C4,person154_bacteria_728.jpeg,/kaggle/input/chest-xray-pneumonia/chest_xray/test/PNEUMONIA/person154_bacteria_728.jpeg,PNEUMONIA,NORMAL,0.002693670568987727,FN,bacteria
