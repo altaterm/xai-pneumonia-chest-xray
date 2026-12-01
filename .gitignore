@@ -1,0 +1,10 @@
+# Whitelist: publish only the code, README and findings (no course PDFs, report or local notes)
+*
+!.gitignore
+!README.md
+!Assignment3_XAI_Pneumonia.ipynb
+!figures/
+!figures/*.png
+!results/
+!results/*.json
+!results/*.csv
